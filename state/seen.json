@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T20:51:42+07:00",
+  "updatedAt": "2026-11-29T02:20:23+07:00",
   "items": {
     "rss:simonwillison:40554e21f87e8f4b": {
       "url": "https://simonwillison.net/2026/Oct/6/scrimshaw-jukebox/",
@@ -1339,6 +1339,14 @@
       "source": "rss:martin-fowler",
       "seenAt": "2026-11-28T20:51:42+07:00",
       "digestAt": "2026-11-28T20:51:42+07:00",
+      "status": "sent"
+    },
+    "rss:simonwillison:dd05f6b63cb65485": {
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "source": "rss:simonwillison",
+      "seenAt": "2026-11-29T02:20:23+07:00",
+      "digestAt": "2026-11-29T02:20:23+07:00",
       "status": "sent"
     }
   }
