@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T13:33:22+07:00",
+  "updatedAt": "2026-11-29T12:54:04+07:00",
   "items": {
-    "rss:quantum-computing-report:https://quantumcomputingreport.com/?p=48239": {
-      "url": "https://quantumcomputingreport.com/nord-quantique-secures-10-million-darpa-quantum-benchmarking-initiative-stage-b-agreement-extension/",
-      "title": "Nord Quantique Secures $10 Million DARPA Quantum Benchmarking Initiative Stage B Agreement Extension",
-      "source": "rss:quantum-computing-report",
-      "seenAt": "2026-10-30T11:39:02+07:00",
-      "digestAt": "2026-10-30T11:39:02+07:00",
-      "status": "sent"
-    },
     "rss:npj-quantum-information:3dd5f2d5ce3e56e6": {
       "url": "https://www.nature.com/articles/s41534-026-01403-y",
       "title": "Scalable neural decoders for practical real-time quantum error correction",
@@ -629,6 +621,38 @@
       "source": "rss:arxiv-quant-ph",
       "seenAt": "2026-11-26T14:04:07+07:00",
       "digestAt": "2026-11-26T14:04:07+07:00",
+      "status": "sent"
+    },
+    "rss:quantum-journal:https://quantum-journal.org/?post_type=paper&p=19325": {
+      "url": "https://quantum-journal.org/papers/q-2026-11-27-2286/",
+      "title": "Decoding Multimode Gottesman-Kitaev-Preskill Codes with Noisy Auxiliary States",
+      "source": "rss:quantum-journal",
+      "seenAt": "2026-11-29T12:54:04+07:00",
+      "digestAt": "2026-11-29T12:54:04+07:00",
+      "status": "sent"
+    },
+    "rss:prx-quantum:a37df55a54de5274": {
+      "url": "http://link.aps.org/doi/10.1103/ghn4-8y96",
+      "title": "<i>In Situ</i> Benchmarking of Fault-Tolerant Quantum Circuits: Clifford Circuits",
+      "source": "rss:prx-quantum",
+      "seenAt": "2026-11-29T12:54:04+07:00",
+      "digestAt": "2026-11-29T12:54:04+07:00",
+      "status": "sent"
+    },
+    "rss:prx-quantum:8b32319be91b0ae5": {
+      "url": "http://link.aps.org/doi/10.1103/z1hc-nqw5",
+      "title": "Adaptive Estimation of Drifting Noise in Quantum Error Correction",
+      "source": "rss:prx-quantum",
+      "seenAt": "2026-11-29T12:54:04+07:00",
+      "digestAt": "2026-11-29T12:54:04+07:00",
+      "status": "sent"
+    },
+    "rss:quantum-journal:https://quantum-journal.org/?post_type=paper&p=19297": {
+      "url": "https://quantum-journal.org/papers/q-2026-11-25-2282/",
+      "title": "Climbing the Clifford Hierarchy",
+      "source": "rss:quantum-journal",
+      "seenAt": "2026-11-29T12:54:04+07:00",
+      "digestAt": "2026-11-29T12:54:04+07:00",
       "status": "sent"
     }
   }
