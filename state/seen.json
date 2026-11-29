@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T02:20:23+07:00",
+  "updatedAt": "2026-11-29T11:12:56+07:00",
   "items": {
     "rss:simonwillison:40554e21f87e8f4b": {
       "url": "https://simonwillison.net/2026/Oct/6/scrimshaw-jukebox/",
@@ -160,29 +160,6 @@
       "source": "rss:martin-fowler",
       "seenAt": "2026-10-30T24:48:57+07:00",
       "digestAt": "2026-10-30T24:48:57+07:00",
-      "status": "sent"
-    },
-    "rss:simonwillison:95cafd4597e819bb": {
-      "url": "https://simonwillison.net/2026/Oct/29/ben-hylak/",
-      "title": "Quoting Ben Hylak",
-      "source": "rss:simonwillison",
-      "seenAt": "2026-10-30T10:11:28+07:00",
-      "status": "skipped"
-    },
-    "rss:simonwillison:49d99f09e516b736": {
-      "url": "https://simonwillison.net/2026/Oct/29/api-credits/",
-      "title": "API credits benefit for eligible ChatGPT subscriptions",
-      "source": "rss:simonwillison",
-      "seenAt": "2026-10-30T10:11:32+07:00",
-      "digestAt": "2026-10-30T10:11:32+07:00",
-      "status": "sent"
-    },
-    "rss:martin-fowler:815e9f76383a9012": {
-      "url": "https://martinfowler.com/bliki/LLM-Voice.html",
-      "title": "Bliki: LLM Voice",
-      "source": "rss:martin-fowler",
-      "seenAt": "2026-10-30T10:11:32+07:00",
-      "digestAt": "2026-10-30T10:11:32+07:00",
       "status": "sent"
     },
     "hn:50294702": {
@@ -1347,6 +1324,22 @@
       "source": "rss:simonwillison",
       "seenAt": "2026-11-29T02:20:23+07:00",
       "digestAt": "2026-11-29T02:20:23+07:00",
+      "status": "sent"
+    },
+    "rss:martin-fowler:815e9f76383a9012": {
+      "url": "https://martinfowler.com/bliki/LLM-Voice.html",
+      "title": "Bliki: LLM Voice",
+      "source": "rss:martin-fowler",
+      "seenAt": "2026-11-29T11:12:56+07:00",
+      "digestAt": "2026-11-29T11:12:56+07:00",
+      "status": "sent"
+    },
+    "rss:simonwillison:01fcebd386af17fb": {
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "title": "datasette-charts-pie 0.1a0",
+      "source": "rss:simonwillison",
+      "seenAt": "2026-11-29T11:12:56+07:00",
+      "digestAt": "2026-11-29T11:12:56+07:00",
       "status": "sent"
     }
   }
