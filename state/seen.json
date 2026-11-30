@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T02:42:58+07:00",
+  "updatedAt": "2026-11-30T11:46:55+07:00",
   "items": {
     "rss:simonwillison:40554e21f87e8f4b": {
       "url": "https://simonwillison.net/2026/Oct/6/scrimshaw-jukebox/",
@@ -175,22 +175,6 @@
       "source": "rss:cloudflare",
       "seenAt": "2026-10-31T24:28:43+07:00",
       "digestAt": "2026-10-31T24:28:43+07:00",
-      "status": "sent"
-    },
-    "rss:simonwillison:3b8361d079acb9cc": {
-      "url": "https://simonwillison.net/2026/Oct/30/nesformer/",
-      "title": "dbreunig/nesformer",
-      "source": "rss:simonwillison",
-      "seenAt": "2026-10-31T09:56:51+07:00",
-      "digestAt": "2026-10-31T09:56:51+07:00",
-      "status": "sent"
-    },
-    "rss:cloudflare:01M66XYRNK559YY01V2P37EBD7": {
-      "url": "https://blog.cloudflare.com/emudhra-patching/",
-      "title": "4 real? Tracking exploitation and patching of eMudhra’s weak keys",
-      "source": "rss:cloudflare",
-      "seenAt": "2026-10-31T09:56:51+07:00",
-      "digestAt": "2026-10-31T09:56:51+07:00",
       "status": "sent"
     },
     "rss:simonwillison:5433d48c0a4a7162": {
@@ -1340,6 +1324,37 @@
       "source": "rss:simonwillison",
       "seenAt": "2026-11-29T11:12:56+07:00",
       "digestAt": "2026-11-29T11:12:56+07:00",
+      "status": "sent"
+    },
+    "rss:simonwillison:17b57b272351bf3b": {
+      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+      "title": "sqlite-utils 4.2.2",
+      "source": "rss:simonwillison",
+      "seenAt": "2026-11-30T11:46:48+07:00",
+      "status": "skipped"
+    },
+    "rss:simonwillison:e7e8cb3d14ff0aaf": {
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "source": "rss:simonwillison",
+      "seenAt": "2026-11-30T11:46:55+07:00",
+      "digestAt": "2026-11-30T11:46:55+07:00",
+      "status": "sent"
+    },
+    "rss:cloudflare:01M66XYRNK559YY01V2P37EBD7": {
+      "url": "https://blog.cloudflare.com/emudhra-patching/",
+      "title": "4 real? Tracking exploitation and patching of eMudhra’s weak keys",
+      "source": "rss:cloudflare",
+      "seenAt": "2026-11-30T11:46:55+07:00",
+      "digestAt": "2026-11-30T11:46:55+07:00",
+      "status": "sent"
+    },
+    "rss:simonwillison:4daaf12faf959d53": {
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
+      "title": "datasette-charts 0.5a0",
+      "source": "rss:simonwillison",
+      "seenAt": "2026-11-30T11:46:55+07:00",
+      "digestAt": "2026-11-30T11:46:55+07:00",
       "status": "sent"
     }
   }
