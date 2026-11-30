@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T12:54:04+07:00",
+  "updatedAt": "2026-11-30T13:32:17+07:00",
   "items": {
     "rss:npj-quantum-information:3dd5f2d5ce3e56e6": {
       "url": "https://www.nature.com/articles/s41534-026-01403-y",
@@ -653,6 +653,14 @@
       "source": "rss:quantum-journal",
       "seenAt": "2026-11-29T12:54:04+07:00",
       "digestAt": "2026-11-29T12:54:04+07:00",
+      "status": "sent"
+    },
+    "rss:quantum-computing-report:https://quantumcomputingreport.com/?p=49328": {
+      "url": "https://quantumcomputingreport.com/bluequbit-selects-eight-research-teams-for-150000-quantum-flywheel-grant-program/",
+      "title": "BlueQubit Selects Eight Research Teams for $150,000 Quantum Flywheel Grant Program",
+      "source": "rss:quantum-computing-report",
+      "seenAt": "2026-11-30T13:32:17+07:00",
+      "digestAt": "2026-11-30T13:32:17+07:00",
       "status": "sent"
     }
   }
