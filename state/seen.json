@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T07:40:38+07:00",
+  "updatedAt": "2026-12-01T19:36:53+07:00",
   "items": {
     "rss:simonwillison:40554e21f87e8f4b": {
       "url": "https://simonwillison.net/2026/Oct/6/scrimshaw-jukebox/",
@@ -175,21 +175,6 @@
       "source": "rss:cloudflare",
       "seenAt": "2026-10-31T24:28:43+07:00",
       "digestAt": "2026-10-31T24:28:43+07:00",
-      "status": "sent"
-    },
-    "rss:simonwillison:5433d48c0a4a7162": {
-      "url": "https://simonwillison.net/2026/Oct/31/datasette-llm/",
-      "title": "datasette-llm 0.1a9",
-      "source": "rss:simonwillison",
-      "seenAt": "2026-11-01T09:51:02+07:00",
-      "status": "skipped"
-    },
-    "rss:simonwillison:a181817ce8345f3a": {
-      "url": "https://simonwillison.net/2026/Oct/31/how-we-took-over-chatgpt-accounts/",
-      "title": "How We Took Over ChatGPT Accounts",
-      "source": "rss:simonwillison",
-      "seenAt": "2026-11-01T09:51:04+07:00",
-      "digestAt": "2026-11-01T09:51:04+07:00",
       "status": "sent"
     },
     "rss:simonwillison:b72dc720cf78e393": {
@@ -1370,6 +1355,21 @@
       "source": "rss:netflix-tech",
       "seenAt": "2026-12-01T07:40:38+07:00",
       "digestAt": "2026-12-01T07:40:38+07:00",
+      "status": "sent"
+    },
+    "rss:simonwillison:1fa53f2a8e4fe66f": {
+      "url": "https://simonwillison.net/2026/Nov/23/llm-glm/",
+      "title": "llm-glm 0.1",
+      "source": "rss:simonwillison",
+      "seenAt": "2026-12-01T19:36:50+07:00",
+      "status": "extract_failed"
+    },
+    "rss:cloudflare:01M8QHTG2X8919VMG9FHJMCABJ": {
+      "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+      "title": "Post-quantum cryptography is still safe",
+      "source": "rss:cloudflare",
+      "seenAt": "2026-12-01T19:36:53+07:00",
+      "digestAt": "2026-12-01T19:36:53+07:00",
       "status": "sent"
     }
   }
