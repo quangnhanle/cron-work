@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T13:32:17+07:00",
+  "updatedAt": "2026-12-01T21:36:30+07:00",
   "items": {
     "rss:npj-quantum-information:3dd5f2d5ce3e56e6": {
       "url": "https://www.nature.com/articles/s41534-026-01403-y",
@@ -8,38 +8,6 @@
       "source": "rss:npj-quantum-information",
       "seenAt": "2026-11-08T11:45:20+07:00",
       "status": "skipped"
-    },
-    "rss:prx-quantum:7da5feb2109ef42a": {
-      "url": "http://link.aps.org/doi/10.1103/6k5x-ztqt",
-      "title": "Beam Search Decoder for Quantum Low-Density Parity-Check Codes",
-      "source": "rss:prx-quantum",
-      "seenAt": "2026-11-01T11:42:07+07:00",
-      "digestAt": "2026-11-01T11:42:07+07:00",
-      "status": "sent"
-    },
-    "rss:prx-quantum:4906e115b02be677": {
-      "url": "http://link.aps.org/doi/10.1103/sqcs-jk1z",
-      "title": "Chiral Color Code: Single-Shot Error Correction for Exotic Topological Order",
-      "source": "rss:prx-quantum",
-      "seenAt": "2026-11-01T11:42:07+07:00",
-      "digestAt": "2026-11-01T11:42:07+07:00",
-      "status": "sent"
-    },
-    "rss:quantum-journal:https://quantum-journal.org/?post_type=paper&p=18914": {
-      "url": "https://quantum-journal.org/papers/q-2026-10-07-2229/",
-      "title": "Enhanced measurements on quantum computers via the simultaneous probing of non-commuting Pauli operators",
-      "source": "rss:quantum-journal",
-      "seenAt": "2026-11-01T11:42:07+07:00",
-      "digestAt": "2026-11-01T11:42:07+07:00",
-      "status": "sent"
-    },
-    "rss:quantum-journal:https://quantum-journal.org/?post_type=paper&p=19024": {
-      "url": "https://quantum-journal.org/papers/q-2026-10-22-2244/",
-      "title": "Failure of the mean-field Hartree approximation for a bosonic many-body system with non-Hermitian Hamiltonian",
-      "source": "rss:quantum-journal",
-      "seenAt": "2026-11-01T11:42:07+07:00",
-      "digestAt": "2026-11-01T11:42:07+07:00",
-      "status": "sent"
     },
     "rss:quantum-computing-report:https://quantumcomputingreport.com/?p=48334": {
       "url": "https://quantumcomputingreport.com/quantinuum-chief-scientist-argues-physical-fidelity-trumps-gate-speed-in-fault-tolerant-scaling-race/",
@@ -661,6 +629,38 @@
       "source": "rss:quantum-computing-report",
       "seenAt": "2026-11-30T13:32:17+07:00",
       "digestAt": "2026-11-30T13:32:17+07:00",
+      "status": "sent"
+    },
+    "rss:arxiv-quant-ph:oai:arXiv.org:2611.18504v2": {
+      "url": "https://arxiv.org/abs/2611.18504",
+      "title": "Agentic AI for Discovering Fault-Tolerant Quantum Circuits",
+      "source": "rss:arxiv-quant-ph",
+      "seenAt": "2026-12-01T21:36:30+07:00",
+      "digestAt": "2026-12-01T21:36:30+07:00",
+      "status": "sent"
+    },
+    "rss:arxiv-quant-ph:oai:arXiv.org:2611.40935v1": {
+      "url": "https://arxiv.org/abs/2611.40935",
+      "title": "Error-tolerant gate set for single-ion logical qubits",
+      "source": "rss:arxiv-quant-ph",
+      "seenAt": "2026-12-01T21:36:30+07:00",
+      "digestAt": "2026-12-01T21:36:30+07:00",
+      "status": "sent"
+    },
+    "rss:arxiv-quant-ph:oai:arXiv.org:2611.41826v1": {
+      "url": "https://arxiv.org/abs/2611.41826",
+      "title": "A quantum store-and-forward switch achieving order-of-magnitude throughput gains from combining logical ebits on atom-cavity arrays",
+      "source": "rss:arxiv-quant-ph",
+      "seenAt": "2026-12-01T21:36:30+07:00",
+      "digestAt": "2026-12-01T21:36:30+07:00",
+      "status": "sent"
+    },
+    "rss:arxiv-quant-ph:oai:arXiv.org:2611.40634v1": {
+      "url": "https://arxiv.org/abs/2611.40634",
+      "title": "Deterministic Multiphoton Entanglement Towards Fault Tolerance",
+      "source": "rss:arxiv-quant-ph",
+      "seenAt": "2026-12-01T21:36:30+07:00",
+      "digestAt": "2026-12-01T21:36:30+07:00",
       "status": "sent"
     }
   }
