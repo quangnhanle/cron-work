@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T03:22:02+07:00",
+  "updatedAt": "2026-12-04T06:58:49+07:00",
   "items": {
     "rss:npj-quantum-information:3dd5f2d5ce3e56e6": {
       "url": "https://www.nature.com/articles/s41534-026-01403-y",
@@ -677,6 +677,38 @@
       "source": "rss:arxiv-quant-ph",
       "seenAt": "2026-12-03T03:22:02+07:00",
       "digestAt": "2026-12-03T03:22:02+07:00",
+      "status": "sent"
+    },
+    "rss:arxiv-quant-ph:oai:arXiv.org:2603.09901v3": {
+      "url": "https://arxiv.org/abs/2603.09901",
+      "title": "Has quantum advantage been achieved?",
+      "source": "rss:arxiv-quant-ph",
+      "seenAt": "2026-12-04T06:58:49+07:00",
+      "digestAt": "2026-12-04T06:58:49+07:00",
+      "status": "sent"
+    },
+    "rss:arxiv-quant-ph:oai:arXiv.org:2612.03441v1": {
+      "url": "https://arxiv.org/abs/2612.03441",
+      "title": "A categorical harness for simultaneous end-to-end compilation of variational quantum programs",
+      "source": "rss:arxiv-quant-ph",
+      "seenAt": "2026-12-04T06:58:49+07:00",
+      "digestAt": "2026-12-04T06:58:49+07:00",
+      "status": "sent"
+    },
+    "rss:arxiv-quant-ph:oai:arXiv.org:2612.04231v1": {
+      "url": "https://arxiv.org/abs/2612.04231",
+      "title": "An Efficient, Universal and Scalable Quantum Compiler",
+      "source": "rss:arxiv-quant-ph",
+      "seenAt": "2026-12-04T06:58:49+07:00",
+      "digestAt": "2026-12-04T06:58:49+07:00",
+      "status": "sent"
+    },
+    "rss:arxiv-quant-ph:oai:arXiv.org:2612.01535v2": {
+      "url": "https://arxiv.org/abs/2612.01535",
+      "title": "Consensus matching decoder for quantum low-density parity-check codes under circuit-level noise",
+      "source": "rss:arxiv-quant-ph",
+      "seenAt": "2026-12-04T06:58:49+07:00",
+      "digestAt": "2026-12-04T06:58:49+07:00",
       "status": "sent"
     }
   }
