@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T06:58:49+07:00",
+  "updatedAt": "2026-12-04T20:23:05+07:00",
   "items": {
     "rss:npj-quantum-information:3dd5f2d5ce3e56e6": {
       "url": "https://www.nature.com/articles/s41534-026-01403-y",
@@ -8,22 +8,6 @@
       "source": "rss:npj-quantum-information",
       "seenAt": "2026-11-08T11:45:20+07:00",
       "status": "skipped"
-    },
-    "rss:quantum-computing-report:https://quantumcomputingreport.com/?p=48368": {
-      "url": "https://quantumcomputingreport.com/alice-bob-demonstrates-multi-hour-physical-bit-flip-suppression-on-single-cat-and-helium-2-processors/",
-      "title": "Alice & Bob Demonstrates Multi-Hour Physical Bit-Flip Suppression on Single-Cat and Helium 2 Processors",
-      "source": "rss:quantum-computing-report",
-      "seenAt": "2026-11-04T12:02:42+07:00",
-      "digestAt": "2026-11-04T12:02:42+07:00",
-      "status": "sent"
-    },
-    "rss:quantum-computing-report:https://quantumcomputingreport.com/?p=48375": {
-      "url": "https://quantumcomputingreport.com/quint-computing-secures-e9-1m-10-2m-usd-seed-round-to-scale-hardware-level-quantum-error-correction/",
-      "title": "Quint Computing Secures €9.1M ($10.2M USD) Seed Round to Scale Hardware-Level Quantum Error Correction",
-      "source": "rss:quantum-computing-report",
-      "seenAt": "2026-11-04T12:02:42+07:00",
-      "digestAt": "2026-11-04T12:02:42+07:00",
-      "status": "sent"
     },
     "rss:quantum-computing-report:https://quantumcomputingreport.com/?p=48427": {
       "url": "https://quantumcomputingreport.com/ibm-ornl-and-amd-deploy-co-located-quantum-error-correction-platform-in-poughkeepsie/",
@@ -709,6 +693,46 @@
       "source": "rss:arxiv-quant-ph",
       "seenAt": "2026-12-04T06:58:49+07:00",
       "digestAt": "2026-12-04T06:58:49+07:00",
+      "status": "sent"
+    },
+    "rss:arxiv-quant-ph:oai:arXiv.org:2612.06046v1": {
+      "url": "https://arxiv.org/abs/2612.06046",
+      "title": "Improved quantum algorithm for factoring integers with Jacobi symbol",
+      "source": "rss:arxiv-quant-ph",
+      "seenAt": "2026-12-04T20:23:05+07:00",
+      "digestAt": "2026-12-04T20:23:05+07:00",
+      "status": "sent"
+    },
+    "rss:arxiv-quant-ph:oai:arXiv.org:2612.05937v1": {
+      "url": "https://arxiv.org/abs/2612.05937",
+      "title": "Modeling the Classical Side of Fault Tolerance: Compilation and Cycle-Level Simulation for FTQC",
+      "source": "rss:arxiv-quant-ph",
+      "seenAt": "2026-12-04T20:23:05+07:00",
+      "digestAt": "2026-12-04T20:23:05+07:00",
+      "status": "sent"
+    },
+    "rss:arxiv-quant-ph:oai:arXiv.org:2611.33389v2": {
+      "url": "https://arxiv.org/abs/2611.33389",
+      "title": "Constructively Embedding Quantum Error-Correcting Codes",
+      "source": "rss:arxiv-quant-ph",
+      "seenAt": "2026-12-04T20:23:05+07:00",
+      "digestAt": "2026-12-04T20:23:05+07:00",
+      "status": "sent"
+    },
+    "rss:arxiv-quant-ph:oai:arXiv.org:2612.04400v1": {
+      "url": "https://arxiv.org/abs/2612.04400",
+      "title": "Intensity-Constrained Markov Random Field Maximum A Posteriori Estimation on Extended Bose-Hubbard Lattices",
+      "source": "rss:arxiv-quant-ph",
+      "seenAt": "2026-12-04T20:23:05+07:00",
+      "digestAt": "2026-12-04T20:23:05+07:00",
+      "status": "sent"
+    },
+    "rss:quantum-computing-report:https://quantumcomputingreport.com/?p=49612": {
+      "url": "https://quantumcomputingreport.com/parityqc-pasqal-and-thales-launch-e4-million-4-3-million-usd-copana-fault-tolerant-neutral-atom-project-under-european-defence-fund/",
+      "title": "ParityQC, Pasqal, and Thales Launch €4 Million ($4.3 Million USD) CoPaNA Fault-Tolerant Neutral-Atom Project Under European Defence Fund",
+      "source": "rss:quantum-computing-report",
+      "seenAt": "2026-12-04T20:23:05+07:00",
+      "digestAt": "2026-12-04T20:23:05+07:00",
       "status": "sent"
     }
   }
