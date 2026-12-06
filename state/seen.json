@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T13:19:51+07:00",
+  "updatedAt": "2026-12-06T13:03:44+07:00",
   "items": {
     "rss:npj-quantum-information:3dd5f2d5ce3e56e6": {
       "url": "https://www.nature.com/articles/s41534-026-01403-y",
@@ -8,54 +8,6 @@
       "source": "rss:npj-quantum-information",
       "seenAt": "2026-11-08T11:45:20+07:00",
       "status": "skipped"
-    },
-    "rss:quantum-computing-report:https://quantumcomputingreport.com/?p=48427": {
-      "url": "https://quantumcomputingreport.com/ibm-ornl-and-amd-deploy-co-located-quantum-error-correction-platform-in-poughkeepsie/",
-      "title": "IBM, ORNL, and AMD Deploy Co-Located Quantum Error Correction Platform in Poughkeepsie",
-      "source": "rss:quantum-computing-report",
-      "seenAt": "2026-11-06T12:24:58+07:00",
-      "digestAt": "2026-11-06T12:24:58+07:00",
-      "status": "sent"
-    },
-    "rss:arxiv-quant-ph:oai:arXiv.org:2607.06557v3": {
-      "url": "https://arxiv.org/abs/2607.06557",
-      "title": "Quantum Channel Polynomial Processing",
-      "source": "rss:arxiv-quant-ph",
-      "seenAt": "2026-11-06T12:24:58+07:00",
-      "digestAt": "2026-11-06T12:24:58+07:00",
-      "status": "sent"
-    },
-    "rss:arxiv-quant-ph:oai:arXiv.org:2506.15784v3": {
-      "url": "https://arxiv.org/abs/2506.15784",
-      "title": "Fast simulations of X-ray absorption spectroscopy for battery materials on a quantum computer",
-      "source": "rss:arxiv-quant-ph",
-      "seenAt": "2026-11-06T12:24:58+07:00",
-      "digestAt": "2026-11-06T12:24:58+07:00",
-      "status": "sent"
-    },
-    "rss:arxiv-quant-ph:oai:arXiv.org:2604.21866v2": {
-      "url": "https://arxiv.org/abs/2604.21866",
-      "title": "High-performance cellular automaton decoders for quantum repetition and toric code",
-      "source": "rss:arxiv-quant-ph",
-      "seenAt": "2026-11-06T12:24:58+07:00",
-      "digestAt": "2026-11-06T12:24:58+07:00",
-      "status": "sent"
-    },
-    "rss:quantum-computing-report:https://quantumcomputingreport.com/?p=48431": {
-      "url": "https://quantumcomputingreport.com/horizon-quantum-signs-letter-of-intent-to-acquire-entropica-labs-for-27-million/",
-      "title": "Horizon Quantum Signs Letter of Intent to Acquire Entropica Labs for $27 Million",
-      "source": "rss:quantum-computing-report",
-      "seenAt": "2026-11-06T12:24:58+07:00",
-      "digestAt": "2026-11-06T12:24:58+07:00",
-      "status": "sent"
-    },
-    "rss:arxiv-quant-ph:oai:arXiv.org:2611.08151v1": {
-      "url": "https://arxiv.org/abs/2611.08151",
-      "title": "Machine learning quantum data to accelerate quantum Monte Carlo",
-      "source": "rss:arxiv-quant-ph",
-      "seenAt": "2026-11-06T12:24:58+07:00",
-      "digestAt": "2026-11-06T12:24:58+07:00",
-      "status": "sent"
     },
     "rss:arxiv-quant-ph:oai:arXiv.org:2611.06975v1": {
       "url": "https://arxiv.org/abs/2611.06975",
@@ -733,6 +685,30 @@
       "source": "rss:quantum-computing-report",
       "seenAt": "2026-12-04T20:23:05+07:00",
       "digestAt": "2026-12-04T20:23:05+07:00",
+      "status": "sent"
+    },
+    "rss:prx-quantum:ef5c0d09740beaa7": {
+      "url": "http://link.aps.org/doi/10.1103/989h-xjqv",
+      "title": "Algorithmic Construction of Gapped Boundaries for Topological Stabilizer Codes: A Route to Low-Overhead Planar qLDPC Codes",
+      "source": "rss:prx-quantum",
+      "seenAt": "2026-12-06T13:03:43+07:00",
+      "digestAt": "2026-12-06T13:03:43+07:00",
+      "status": "sent"
+    },
+    "rss:quantum-journal:https://quantum-journal.org/?post_type=paper&p=19222": {
+      "url": "https://quantum-journal.org/papers/q-2026-11-18-2271/",
+      "title": "Computational complexity of Berry phase estimation in topological phases of matter",
+      "source": "rss:quantum-journal",
+      "seenAt": "2026-12-06T13:03:44+07:00",
+      "digestAt": "2026-12-06T13:03:44+07:00",
+      "status": "sent"
+    },
+    "rss:prx-quantum:ef7f196173777e06": {
+      "url": "http://link.aps.org/doi/10.1103/z5x1-2mr9",
+      "title": "Dispersive Qubit Readout with Intrinsic Resonator Reset",
+      "source": "rss:prx-quantum",
+      "seenAt": "2026-12-06T13:03:44+07:00",
+      "digestAt": "2026-12-06T13:03:44+07:00",
       "status": "sent"
     }
   }
