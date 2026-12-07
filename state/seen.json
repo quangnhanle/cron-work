@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T13:03:44+07:00",
+  "updatedAt": "2026-12-07T13:32:58+07:00",
   "items": {
     "rss:npj-quantum-information:3dd5f2d5ce3e56e6": {
       "url": "https://www.nature.com/articles/s41534-026-01403-y",
@@ -8,30 +8,6 @@
       "source": "rss:npj-quantum-information",
       "seenAt": "2026-11-08T11:45:20+07:00",
       "status": "skipped"
-    },
-    "rss:arxiv-quant-ph:oai:arXiv.org:2611.06975v1": {
-      "url": "https://arxiv.org/abs/2611.06975",
-      "title": "Physical regimes of quartic quantum advantage in elastic media simulation",
-      "source": "rss:arxiv-quant-ph",
-      "seenAt": "2026-11-07T11:54:18+07:00",
-      "digestAt": "2026-11-07T11:54:18+07:00",
-      "status": "sent"
-    },
-    "rss:arxiv-quant-ph:oai:arXiv.org:2511.05492v3": {
-      "url": "https://arxiv.org/abs/2511.05492",
-      "title": "Quantum Data Representation via Circuit Partitioning and Reintegration",
-      "source": "rss:arxiv-quant-ph",
-      "seenAt": "2026-11-07T11:54:18+07:00",
-      "digestAt": "2026-11-07T11:54:18+07:00",
-      "status": "sent"
-    },
-    "rss:arxiv-quant-ph:oai:arXiv.org:2611.06997v1": {
-      "url": "https://arxiv.org/abs/2611.06997",
-      "title": "All Bell inequalities with a quantum advantage in the minimal scenario are self-testing",
-      "source": "rss:arxiv-quant-ph",
-      "seenAt": "2026-11-07T11:54:18+07:00",
-      "digestAt": "2026-11-07T11:54:18+07:00",
-      "status": "sent"
     },
     "rss:npj-quantum-information:337d6d4fa384dadd": {
       "url": "https://www.nature.com/articles/s41534-026-01401-0",
@@ -709,6 +685,46 @@
       "source": "rss:prx-quantum",
       "seenAt": "2026-12-06T13:03:44+07:00",
       "digestAt": "2026-12-06T13:03:44+07:00",
+      "status": "sent"
+    },
+    "rss:arxiv-quant-ph:oai:arXiv.org:2609.03073v2": {
+      "url": "https://arxiv.org/abs/2609.03073",
+      "title": "Optimized Matrix-Product State Simulations of Quantum Error Correction Circuits",
+      "source": "rss:arxiv-quant-ph",
+      "seenAt": "2026-12-07T13:32:58+07:00",
+      "digestAt": "2026-12-07T13:32:58+07:00",
+      "status": "sent"
+    },
+    "rss:arxiv-quant-ph:oai:arXiv.org:2612.07454v1": {
+      "url": "https://arxiv.org/abs/2612.07454",
+      "title": "Hardware-Aware Scheduling and Resource Estimates with qLDPC Codes on Neutral-Atom Arrays",
+      "source": "rss:arxiv-quant-ph",
+      "seenAt": "2026-12-07T13:32:58+07:00",
+      "digestAt": "2026-12-07T13:32:58+07:00",
+      "status": "sent"
+    },
+    "rss:arxiv-quant-ph:oai:arXiv.org:2505.22502v3": {
+      "url": "https://arxiv.org/abs/2505.22502",
+      "title": "Assessing Quantum Advantage for Gaussian Process Regression",
+      "source": "rss:arxiv-quant-ph",
+      "seenAt": "2026-12-07T13:32:58+07:00",
+      "digestAt": "2026-12-07T13:32:58+07:00",
+      "status": "sent"
+    },
+    "rss:arxiv-quant-ph:oai:arXiv.org:2612.06400v1": {
+      "url": "https://arxiv.org/abs/2612.06400",
+      "title": "Cluster Decoders Part I: Near-Optimality on the Surface Code",
+      "source": "rss:arxiv-quant-ph",
+      "seenAt": "2026-12-07T13:32:58+07:00",
+      "digestAt": "2026-12-07T13:32:58+07:00",
+      "status": "sent"
+    },
+    "rss:quantum-computing-report:https://quantumcomputingreport.com/?p=49757": {
+      "url": "https://quantumcomputingreport.com/quantinuum-awarded-uk-proqure-contract-to-build-trapped-ion-development-testbed-with-nu-quantum-and-riverlane/",
+      "title": "Quantinuum Awarded UK ProQure Contract to Build Trapped-Ion Development Testbed with Nu Quantum and Riverlane",
+      "source": "rss:quantum-computing-report",
+      "seenAt": "2026-12-07T13:32:58+07:00",
+      "digestAt": "2026-12-07T13:32:58+07:00",
       "status": "sent"
     }
   }
