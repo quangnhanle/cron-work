@@ -1,52 +1,13 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T13:32:58+07:00",
+  "updatedAt": "2026-12-08T17:00:29+07:00",
   "items": {
-    "rss:npj-quantum-information:3dd5f2d5ce3e56e6": {
-      "url": "https://www.nature.com/articles/s41534-026-01403-y",
-      "title": "Scalable neural decoders for practical real-time quantum error correction",
-      "source": "rss:npj-quantum-information",
-      "seenAt": "2026-11-08T11:45:20+07:00",
-      "status": "skipped"
-    },
     "rss:npj-quantum-information:337d6d4fa384dadd": {
       "url": "https://www.nature.com/articles/s41534-026-01401-0",
       "title": "Fault-tolerant quantum error correction for constant-excitation stabilizer codes under coherent noise",
       "source": "rss:npj-quantum-information",
       "seenAt": "2026-11-15T12:04:13+07:00",
       "status": "skipped"
-    },
-    "rss:prx-quantum:a9ef979a40e769ef": {
-      "url": "http://link.aps.org/doi/10.1103/xysy-q3fp",
-      "title": "End-to-End Quantum Algorithm for Nonlinear Fluid Dynamics with Bounded Quantum Advantage",
-      "source": "rss:prx-quantum",
-      "seenAt": "2026-11-08T11:45:25+07:00",
-      "digestAt": "2026-11-08T11:45:25+07:00",
-      "status": "sent"
-    },
-    "rss:prx-quantum:c3ce23985c22eea8": {
-      "url": "http://link.aps.org/doi/10.1103/y14y-7kp3",
-      "title": "No-Go Theorem on Fault Tolerant Gadgets for Multiple Logical Qubits",
-      "source": "rss:prx-quantum",
-      "seenAt": "2026-11-08T11:45:25+07:00",
-      "digestAt": "2026-11-08T11:45:25+07:00",
-      "status": "sent"
-    },
-    "rss:quantum-journal:https://quantum-journal.org/?post_type=paper&p=18974": {
-      "url": "https://quantum-journal.org/papers/q-2026-10-20-2239/",
-      "title": "Interactive proofs for verifying (quantum) learning and testing",
-      "source": "rss:quantum-journal",
-      "seenAt": "2026-11-08T11:45:25+07:00",
-      "digestAt": "2026-11-08T11:45:25+07:00",
-      "status": "sent"
-    },
-    "rss:quantum-journal:https://quantum-journal.org/?post_type=paper&p=18939": {
-      "url": "https://quantum-journal.org/papers/q-2026-10-13-2234/",
-      "title": "Sampled-Based Guided Quantum Walk: Non-variational quantum algorithm for combinatorial optimization",
-      "source": "rss:quantum-journal",
-      "seenAt": "2026-11-08T11:45:25+07:00",
-      "digestAt": "2026-11-08T11:45:25+07:00",
-      "status": "sent"
     },
     "rss:quantum-computing-report:https://quantumcomputingreport.com/?p=48496": {
       "url": "https://quantumcomputingreport.com/uk-financial-conduct-authority-launches-quantum-experimentation-group-to-evaluate-financial-crime-detection/",
