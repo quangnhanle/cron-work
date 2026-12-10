@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T16:57:32+07:00",
+  "updatedAt": "2026-12-10T20:16:44+07:00",
   "items": {
     "rss:npj-quantum-information:337d6d4fa384dadd": {
       "url": "https://www.nature.com/articles/s41534-026-01401-0",
@@ -671,6 +671,22 @@
       "source": "rss:quantum-computing-report",
       "seenAt": "2026-12-09T16:57:32+07:00",
       "digestAt": "2026-12-09T16:57:32+07:00",
+      "status": "sent"
+    },
+    "rss:arxiv-quant-ph:oai:arXiv.org:2611.04909v2": {
+      "url": "https://arxiv.org/abs/2611.04909",
+      "title": "Fast verification of fault tolerant magic state preparation circuits with the CNOT + T gate set",
+      "source": "rss:arxiv-quant-ph",
+      "seenAt": "2026-12-10T20:16:44+07:00",
+      "digestAt": "2026-12-10T20:16:44+07:00",
+      "status": "sent"
+    },
+    "rss:arxiv-quant-ph:oai:arXiv.org:2612.14126v1": {
+      "url": "https://arxiv.org/abs/2612.14126",
+      "title": "Distance-preserving surface code lattice surgery with $d$ intermodule Bell pairs",
+      "source": "rss:arxiv-quant-ph",
+      "seenAt": "2026-12-10T20:16:44+07:00",
+      "digestAt": "2026-12-10T20:16:44+07:00",
       "status": "sent"
     }
   }
