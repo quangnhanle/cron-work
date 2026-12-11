@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T20:16:44+07:00",
+  "updatedAt": "2026-12-11T20:54:04+07:00",
   "items": {
     "rss:npj-quantum-information:337d6d4fa384dadd": {
       "url": "https://www.nature.com/articles/s41534-026-01401-0",
@@ -8,38 +8,6 @@
       "source": "rss:npj-quantum-information",
       "seenAt": "2026-11-15T12:04:13+07:00",
       "status": "skipped"
-    },
-    "rss:arxiv-quant-ph:oai:arXiv.org:2603.22778v3": {
-      "url": "https://arxiv.org/abs/2603.22778",
-      "title": "Enabling Chemically Accurate Quantum Phase Estimation in the Early Fault-Tolerant Regime via Unitary Weight Concentration",
-      "source": "rss:arxiv-quant-ph",
-      "seenAt": "2026-11-11T11:56:24+07:00",
-      "digestAt": "2026-11-11T11:56:24+07:00",
-      "status": "sent"
-    },
-    "rss:arxiv-quant-ph:oai:arXiv.org:2611.12833v1": {
-      "url": "https://arxiv.org/abs/2611.12833",
-      "title": "GARI++: A General-Purpose Decoder for Quantum Error Correction",
-      "source": "rss:arxiv-quant-ph",
-      "seenAt": "2026-11-11T11:56:24+07:00",
-      "digestAt": "2026-11-11T11:56:24+07:00",
-      "status": "sent"
-    },
-    "rss:arxiv-quant-ph:oai:arXiv.org:2611.12098v1": {
-      "url": "https://arxiv.org/abs/2611.12098",
-      "title": "A Universal Fault-Tolerant Quantum Computing Architecture with Globally Driven Atom Arrays",
-      "source": "rss:arxiv-quant-ph",
-      "seenAt": "2026-11-11T11:56:24+07:00",
-      "digestAt": "2026-11-11T11:56:24+07:00",
-      "status": "sent"
-    },
-    "rss:arxiv-quant-ph:oai:arXiv.org:2512.05322v2": {
-      "url": "https://arxiv.org/abs/2512.05322",
-      "title": "Highly resilient, error-protected quantum gates in a solid-state quantum network node",
-      "source": "rss:arxiv-quant-ph",
-      "seenAt": "2026-11-11T11:56:24+07:00",
-      "digestAt": "2026-11-11T11:56:24+07:00",
-      "status": "sent"
     },
     "rss:quantum-computing-report:https://quantumcomputingreport.com/?p=48677": {
       "url": "https://quantumcomputingreport.com/psiquantum-and-amd-expand-partnership-with-equity-investment-to-co-design-utility-scale-quantum-infrastructure/",
@@ -687,6 +655,46 @@
       "source": "rss:arxiv-quant-ph",
       "seenAt": "2026-12-10T20:16:44+07:00",
       "digestAt": "2026-12-10T20:16:44+07:00",
+      "status": "sent"
+    },
+    "rss:arxiv-quant-ph:oai:arXiv.org:2612.17131v1": {
+      "url": "https://arxiv.org/abs/2612.17131",
+      "title": "A Distributed Fault-Tolerant Quantum Computing Architecture Matching Monolithic Running Times",
+      "source": "rss:arxiv-quant-ph",
+      "seenAt": "2026-12-11T20:54:04+07:00",
+      "digestAt": "2026-12-11T20:54:04+07:00",
+      "status": "sent"
+    },
+    "rss:arxiv-quant-ph:oai:arXiv.org:2612.16840v1": {
+      "url": "https://arxiv.org/abs/2612.16840",
+      "title": "Glutathione Reactivity of Covalent Warheads: Laying the Groundwork for Fault-Tolerant Quantum Computing in Drug Discovery",
+      "source": "rss:arxiv-quant-ph",
+      "seenAt": "2026-12-11T20:54:04+07:00",
+      "digestAt": "2026-12-11T20:54:04+07:00",
+      "status": "sent"
+    },
+    "rss:arxiv-quant-ph:oai:arXiv.org:2612.17296v1": {
+      "url": "https://arxiv.org/abs/2612.17296",
+      "title": "High-rate Quantum LDPC codes on a near-term shuttling spin-qubit processor under correlated noise",
+      "source": "rss:arxiv-quant-ph",
+      "seenAt": "2026-12-11T20:54:04+07:00",
+      "digestAt": "2026-12-11T20:54:04+07:00",
+      "status": "sent"
+    },
+    "rss:quantum-computing-report:https://quantumcomputingreport.com/?p=50023": {
+      "url": "https://quantumcomputingreport.com/ibm-projects-nearly-5-billion-annual-quantum-book-of-business-by-2030-and-30-billion-revenue-potential-within-a-decade/",
+      "title": "IBM Projects Nearly $5 Billion Annual Quantum Book of Business by 2030 and $30 Billion Revenue Potential Within a Decade",
+      "source": "rss:quantum-computing-report",
+      "seenAt": "2026-12-11T20:54:04+07:00",
+      "digestAt": "2026-12-11T20:54:04+07:00",
+      "status": "sent"
+    },
+    "rss:quantum-computing-report:https://quantumcomputingreport.com/?p=49989": {
+      "url": "https://quantumcomputingreport.com/u-s-national-science-foundation-launches-33-million-quantumx-grand-research-challenge-with-eight-industry-partners/",
+      "title": "U.S. National Science Foundation Launches $33 Million Quantum+X Grand Research Challenge With Eight Industry Partners",
+      "source": "rss:quantum-computing-report",
+      "seenAt": "2026-12-11T20:54:04+07:00",
+      "digestAt": "2026-12-11T20:54:04+07:00",
       "status": "sent"
     }
   }
