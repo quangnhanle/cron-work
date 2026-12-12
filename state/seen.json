@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T19:36:53+07:00",
+  "updatedAt": "2026-12-12T11:49:17+07:00",
   "items": {
     "rss:simonwillison:40554e21f87e8f4b": {
       "url": "https://simonwillison.net/2026/Oct/6/scrimshaw-jukebox/",
@@ -184,225 +184,6 @@
       "seenAt": "2026-11-02T24:25:58+07:00",
       "status": "skipped"
     },
-    "rss:simonwillison:215d5e6ee0fa4f77": {
-      "url": "https://simonwillison.net/2026/Nov/1/delete-uv-lock-first/",
-      "title": "If in doubt, delete the uv.lock file",
-      "source": "rss:simonwillison",
-      "seenAt": "2026-11-02T09:58:02+07:00",
-      "digestAt": "2026-11-02T09:58:02+07:00",
-      "status": "sent"
-    },
-    "rss:cloudflare:01M5J4YTFMTRT7PG1Y8HAPNPYG": {
-      "url": "https://blog.cloudflare.com/dns-targeted-zone-builds/",
-      "title": "How we halved DNS build delay and cut memory use by 85%",
-      "source": "rss:cloudflare",
-      "seenAt": "2026-11-03T04:06:32+07:00",
-      "digestAt": "2026-11-03T04:06:32+07:00",
-      "status": "sent"
-    },
-    "rss:simonwillison:8fbbc27028afdfad": {
-      "url": "https://simonwillison.net/2026/Nov/2/llm/",
-      "title": "llm 0.37",
-      "source": "rss:simonwillison",
-      "seenAt": "2026-11-03T11:16:34+07:00",
-      "digestAt": "2026-11-03T11:16:34+07:00",
-      "status": "sent"
-    },
-    "rss:simonwillison:93776c9c2a6b392f": {
-      "url": "https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence/",
-      "title": "The U.S. Census Bureau and “Super Intelligence”",
-      "source": "rss:simonwillison",
-      "seenAt": "2026-11-03T11:16:34+07:00",
-      "digestAt": "2026-11-03T11:16:34+07:00",
-      "status": "sent"
-    },
-    "rss:simonwillison:de959bab941149a9": {
-      "url": "https://simonwillison.net/2026/Nov/3/october-newsletter/",
-      "title": "October sponsors-only newsletter",
-      "source": "rss:simonwillison",
-      "seenAt": "2026-11-03T19:36:21+07:00",
-      "status": "skipped"
-    },
-    "rss:simonwillison:dcf65f4aed7f78c1": {
-      "url": "https://simonwillison.net/2026/Nov/3/a-sound-that-leaks-your-exact-location/",
-      "title": "I discovered a sound that leaks your exact location (and it's everywhere) - YouTube",
-      "source": "rss:simonwillison",
-      "seenAt": "2026-11-03T19:36:26+07:00",
-      "digestAt": "2026-11-03T19:36:26+07:00",
-      "status": "sent"
-    },
-    "rss:simonwillison:f1a111e72742f0df": {
-      "url": "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/",
-      "title": "Qwen 3.8 27B on my laptop can interpret model weights, too",
-      "source": "rss:simonwillison",
-      "seenAt": "2026-11-04T01:50:09+07:00",
-      "digestAt": "2026-11-04T01:50:09+07:00",
-      "status": "sent"
-    },
-    "rss:cloudflare:01M6GJ3RNQ17SDPWXJVW49JAFW": {
-      "url": "https://blog.cloudflare.com/zero-wire/",
-      "title": "Introducing Zero Wire, a hub for investigating critical Internet vulnerabilities",
-      "source": "rss:cloudflare",
-      "seenAt": "2026-11-04T01:50:09+07:00",
-      "digestAt": "2026-11-04T01:50:09+07:00",
-      "status": "sent"
-    },
-    "rss:martin-fowler:85ae60baefcbcf5c": {
-      "url": "https://martinfowler.com/fragments/2026-08-24.html",
-      "title": "Fragments: August 24",
-      "source": "rss:martin-fowler",
-      "seenAt": "2026-11-04T19:47:13+07:00",
-      "digestAt": "2026-11-04T19:47:13+07:00",
-      "status": "sent"
-    },
-    "rss:martin-fowler:49db9a6662d2fb5e": {
-      "url": "https://martinfowler.com/fragments/2026-09-01.html",
-      "title": "Fragments: September  1",
-      "source": "rss:martin-fowler",
-      "seenAt": "2026-11-04T19:47:13+07:00",
-      "digestAt": "2026-11-04T19:47:13+07:00",
-      "status": "sent"
-    },
-    "rss:martin-fowler:d9fbb5d07fdb6b98": {
-      "url": "https://martinfowler.com/articles/2026-dont-like-llms.html",
-      "title": "I don't like LLMs",
-      "source": "rss:martin-fowler",
-      "seenAt": "2026-11-04T19:47:13+07:00",
-      "digestAt": "2026-11-04T19:47:13+07:00",
-      "status": "sent"
-    },
-    "rss:martin-fowler:92852f6b830041a3": {
-      "url": "https://martinfowler.com/articles/making-data-ready-for-agentic-ai.html",
-      "title": "Making Your Data Ready for Agentic AI",
-      "source": "rss:martin-fowler",
-      "seenAt": "2026-11-04T19:47:13+07:00",
-      "digestAt": "2026-11-04T19:47:13+07:00",
-      "status": "sent"
-    },
-    "rss:martin-fowler:fafe571b74e06e1f": {
-      "url": "https://martinfowler.com/fragments/2026-10-04.html",
-      "title": "Fragments: October  4",
-      "source": "rss:martin-fowler",
-      "seenAt": "2026-11-04T19:47:13+07:00",
-      "digestAt": "2026-11-04T19:47:13+07:00",
-      "status": "sent"
-    },
-    "rss:simonwillison:6b1c4708310c50a0": {
-      "url": "https://simonwillison.net/2026/Nov/4/datasette-llm/",
-      "title": "datasette-llm 0.1a10",
-      "source": "rss:simonwillison",
-      "seenAt": "2026-11-05T10:55:16+07:00",
-      "status": "skipped"
-    },
-    "rss:simonwillison:aac81467646f1d03": {
-      "url": "https://simonwillison.net/2026/Nov/3/llm/",
-      "title": "llm 0.37.1",
-      "source": "rss:simonwillison",
-      "seenAt": "2026-11-05T10:55:16+07:00",
-      "status": "skipped"
-    },
-    "rss:cloudflare:01M6HZ245M2MBZAF7ZQXKC85X6": {
-      "url": "https://blog.cloudflare.com/personal-agents-visibility-control/",
-      "title": "See the agents, set the terms: new visibility and control for personal agents",
-      "source": "rss:cloudflare",
-      "seenAt": "2026-11-05T02:07:58+07:00",
-      "digestAt": "2026-11-05T02:07:58+07:00",
-      "status": "sent"
-    },
-    "rss:simonwillison:8265b69742e725ba": {
-      "url": "https://simonwillison.net/2026/Nov/4/datasette-apps/",
-      "title": "datasette-apps 0.3a0",
-      "source": "rss:simonwillison",
-      "seenAt": "2026-11-05T02:07:58+07:00",
-      "digestAt": "2026-11-05T02:07:58+07:00",
-      "status": "sent"
-    },
-    "rss:simonwillison:abbb96cf14716a16": {
-      "url": "https://simonwillison.net/2026/Nov/3/datasette-agent/",
-      "title": "datasette-agent 0.5a0",
-      "source": "rss:simonwillison",
-      "seenAt": "2026-11-05T10:55:20+07:00",
-      "status": "skipped"
-    },
-    "rss:github-engineering:https://github.blog/?p=99030": {
-      "url": "https://github.blog/engineering/architecture-optimization/improving-site-performance-by-shipping-more-css/",
-      "title": "Improving site performance by shipping more CSS",
-      "source": "rss:github-engineering",
-      "seenAt": "2026-11-06T02:15:11+07:00",
-      "digestAt": "2026-11-06T02:15:11+07:00",
-      "status": "sent"
-    },
-    "rss:simonwillison:ff14400f2913b0a2": {
-      "url": "https://simonwillison.net/2026/Nov/5/paul-ford/",
-      "title": "Quoting Paul Ford",
-      "source": "rss:simonwillison",
-      "seenAt": "2026-11-06T10:53:27+07:00",
-      "status": "skipped"
-    },
-    "rss:cloudflare:01M6HXVSQY6XGPSH12AFMB81B9": {
-      "url": "https://blog.cloudflare.com/trusted-agent-delegation/",
-      "title": "Agents aren’t humans (but they kinda are)",
-      "source": "rss:cloudflare",
-      "seenAt": "2026-11-06T10:53:38+07:00",
-      "digestAt": "2026-11-06T10:53:38+07:00",
-      "status": "sent"
-    },
-    "rss:github-engineering:https://github.blog/?p=98586": {
-      "url": "https://github.blog/ai-and-ml/github-copilot/how-we-make-ai-coding-more-cost-efficient-without-sacrificing-task-quality/",
-      "title": "How we make AI coding more cost efficient without sacrificing task quality",
-      "source": "rss:github-engineering",
-      "seenAt": "2026-11-06T10:53:38+07:00",
-      "digestAt": "2026-11-06T10:53:38+07:00",
-      "status": "sent"
-    },
-    "rss:github-engineering:https://github.blog/?p=100002": {
-      "url": "https://github.blog/engineering/architecture-optimization/inside-githubs-new-git-storage-architecture/",
-      "title": "Inside GitHub’s new Git storage architecture",
-      "source": "rss:github-engineering",
-      "seenAt": "2026-11-06T10:53:38+07:00",
-      "digestAt": "2026-11-06T10:53:38+07:00",
-      "status": "sent"
-    },
-    "rss:martin-fowler:8723077df145ba3d": {
-      "url": "https://martinfowler.com/articles/data-product-platform-nav.html",
-      "title": "The Data Product Platform Navigator",
-      "source": "rss:martin-fowler",
-      "seenAt": "2026-11-06T19:42:11+07:00",
-      "digestAt": "2026-11-06T19:42:11+07:00",
-      "status": "sent"
-    },
-    "rss:simonwillison:db8aad7567ee0d78": {
-      "url": "https://simonwillison.net/2026/Nov/6/nilay-patel/",
-      "title": "Quoting Nilay Patel",
-      "source": "rss:simonwillison",
-      "seenAt": "2026-11-07T01:41:37+07:00",
-      "digestAt": "2026-11-07T01:41:37+07:00",
-      "status": "sent"
-    },
-    "rss:cloudflare:01M6PDR60R01B25PZF6REB72W3": {
-      "url": "https://blog.cloudflare.com/vole-mole/",
-      "title": "The post-quantum future of web privacy",
-      "source": "rss:cloudflare",
-      "seenAt": "2026-11-07T01:41:37+07:00",
-      "digestAt": "2026-11-07T01:41:37+07:00",
-      "status": "sent"
-    },
-    "rss:martin-fowler:4be9081f9e05fb91": {
-      "url": "https://martinfowler.com/bliki/SensibleDefault.html",
-      "title": "Bliki: Sensible Default",
-      "source": "rss:martin-fowler",
-      "seenAt": "2026-11-07T01:41:37+07:00",
-      "digestAt": "2026-11-07T01:41:37+07:00",
-      "status": "sent"
-    },
-    "rss:github-engineering:https://github.blog/?p=99275": {
-      "url": "https://github.blog/engineering/architecture-optimization/building-git-infrastructure-for-agent-scale-development/",
-      "title": "Building Git infrastructure for agent-scale development",
-      "source": "rss:github-engineering",
-      "seenAt": "2026-11-07T01:41:37+07:00",
-      "digestAt": "2026-11-07T01:41:37+07:00",
-      "status": "sent"
-    },
     "rss:martin-fowler:5dce93a1c80371a2": {
       "url": "https://martinfowler.com/fragments/2026-09-24.html",
       "title": "Fragments: September 24",
@@ -425,267 +206,6 @@
       "source": "rss:martin-fowler",
       "seenAt": "2026-11-08T24:11:34+07:00",
       "digestAt": "2026-11-08T24:11:34+07:00",
-      "status": "sent"
-    },
-    "rss:simonwillison:fe1f6a98c50b6110": {
-      "url": "https://simonwillison.net/2026/Nov/7/link-rel-next/",
-      "title": "datasette #3046: Don't serve link: rel=next HTTP headers to Firefox for HTML pages",
-      "source": "rss:simonwillison",
-      "seenAt": "2026-11-08T09:56:24+07:00",
-      "digestAt": "2026-11-08T09:56:24+07:00",
-      "status": "sent"
-    },
-    "rss:martin-fowler:73d164d48488f1d8": {
-      "url": "https://martinfowler.com/fragments/2026-09-08.html",
-      "title": "Fragments: September  8",
-      "source": "rss:martin-fowler",
-      "seenAt": "2026-11-08T09:56:24+07:00",
-      "digestAt": "2026-11-08T09:56:24+07:00",
-      "status": "sent"
-    },
-    "rss:martin-fowler:d57f5928adacdd34": {
-      "url": "https://martinfowler.com/fragments/2026-09-16.html",
-      "title": "Fragments: September 16",
-      "source": "rss:martin-fowler",
-      "seenAt": "2026-11-08T18:40:35+07:00",
-      "digestAt": "2026-11-08T18:40:35+07:00",
-      "status": "sent"
-    },
-    "rss:martin-fowler:24c611e27106eeb7": {
-      "url": "https://martinfowler.com/articles/never-send-slides/nail-your-narrative.html",
-      "title": "Nail the Narrative",
-      "source": "rss:martin-fowler",
-      "seenAt": "2026-11-08T18:40:35+07:00",
-      "digestAt": "2026-11-08T18:40:35+07:00",
-      "status": "sent"
-    },
-    "rss:simonwillison:a86fe963d82ab963": {
-      "url": "https://simonwillison.net/2026/Nov/8/sqlite-parse-number-c-vs-rust/",
-      "title": "parse_number() as a SQLite extension: C vs Rust",
-      "source": "rss:simonwillison",
-      "seenAt": "2026-11-09T10:17:41+07:00",
-      "digestAt": "2026-11-09T10:17:41+07:00",
-      "status": "sent"
-    },
-    "rss:simonwillison:4104450b512f4e78": {
-      "url": "https://simonwillison.net/2026/Nov/3/hn-50354278/",
-      "title": "AI is destroying my CS degree",
-      "source": "rss:simonwillison",
-      "seenAt": "2026-11-09T20:36:04+07:00",
-      "status": "skipped"
-    },
-    "rss:cloudflare:01M6SMASVYY5EVPJPHFF7WNPFG": {
-      "url": "https://blog.cloudflare.com/launching-vite-ecosystem-fund/",
-      "title": "Launching the Vite Ecosystem Fund",
-      "source": "rss:cloudflare",
-      "seenAt": "2026-11-09T20:36:12+07:00",
-      "digestAt": "2026-11-09T20:36:12+07:00",
-      "status": "sent"
-    },
-    "rss:simonwillison:cfd192eda4f22e6c": {
-      "url": "https://simonwillison.net/2026/Nov/9/details-summary/",
-      "title": "Hide your slop PR descriptions behind <details><summary>",
-      "source": "rss:simonwillison",
-      "seenAt": "2026-11-09T20:36:12+07:00",
-      "digestAt": "2026-11-09T20:36:12+07:00",
-      "status": "sent"
-    },
-    "rss:simonwillison:5963f0ac82713985": {
-      "url": "https://simonwillison.net/2026/Nov/9/hn-50421091/",
-      "title": "The Web Is More Than Enough, by Paul Ford",
-      "source": "rss:simonwillison",
-      "seenAt": "2026-11-09T20:36:12+07:00",
-      "digestAt": "2026-11-09T20:36:12+07:00",
-      "status": "sent"
-    },
-    "rss:simonwillison:32cf753613ff7d62": {
-      "url": "https://simonwillison.net/2026/Nov/7/hn-50407316/",
-      "title": "Terry Pratchett's Study",
-      "source": "rss:simonwillison",
-      "seenAt": "2026-11-09T20:36:12+07:00",
-      "digestAt": "2026-11-09T20:36:12+07:00",
-      "status": "sent"
-    },
-    "rss:github-engineering:https://github.blog/?p=99002": {
-      "url": "https://github.blog/engineering/user-experience/rendering-huge-pull-requests-in-the-github-copilot-app/",
-      "title": "Rendering huge pull requests in the GitHub Copilot app",
-      "source": "rss:github-engineering",
-      "seenAt": "2026-11-10T04:45:48+07:00",
-      "digestAt": "2026-11-10T04:45:48+07:00",
-      "status": "sent"
-    },
-    "rss:github-engineering:https://github.blog/?p=97992": {
-      "url": "https://github.blog/engineering/using-the-github-copilot-sdk-for-java/",
-      "title": "Using the GitHub Copilot SDK for Java",
-      "source": "rss:github-engineering",
-      "seenAt": "2026-11-10T04:45:48+07:00",
-      "digestAt": "2026-11-10T04:45:48+07:00",
-      "status": "sent"
-    },
-    "rss:github-engineering:https://github.blog/?p=98354": {
-      "url": "https://github.blog/engineering/user-experience/your-alt-text-passes-automated-checks-that-doesnt-mean-its-any-good/",
-      "title": "Your alt text passes automated checks. That doesn’t mean it’s any good.",
-      "source": "rss:github-engineering",
-      "seenAt": "2026-11-10T04:45:48+07:00",
-      "digestAt": "2026-11-10T04:45:48+07:00",
-      "status": "sent"
-    },
-    "rss:martin-fowler:fe30540858995220": {
-      "url": "https://martinfowler.com/articles/exploring-gen-ai/an-accidental-blackboard.html",
-      "title": "An Accidental Blackboard",
-      "source": "rss:martin-fowler",
-      "seenAt": "2026-11-10T04:45:48+07:00",
-      "digestAt": "2026-11-10T04:45:48+07:00",
-      "status": "sent"
-    },
-    "rss:simonwillison:86b4ba3155e4ca0c": {
-      "url": "https://simonwillison.net/2026/Nov/9/llm-anthropic/",
-      "title": "llm-anthropic 0.31",
-      "source": "rss:simonwillison",
-      "seenAt": "2026-11-10T11:56:13+07:00",
-      "status": "skipped"
-    },
-    "rss:simonwillison:ffd0277ad7cd64c2": {
-      "url": "https://simonwillison.net/2026/Nov/9/mysterious-beeps/",
-      "title": "Locating the source of a mysterious beep with Claude",
-      "source": "rss:simonwillison",
-      "seenAt": "2026-11-10T11:56:23+07:00",
-      "digestAt": "2026-11-10T11:56:23+07:00",
-      "status": "sent"
-    },
-    "rss:netflix-tech:https://medium.com/p/d7d85859d808": {
-      "url": "https://netflixtechblog.com/fact-checking-at-scale-building-a-more-accurate-and-efficient-synopsis-factuality-system-d7d85859d808?source=rss----2615bd06b42e---4",
-      "title": "Fact-Checking at Scale: Building a More Accurate and Efficient Synopsis Factuality System",
-      "source": "rss:netflix-tech",
-      "seenAt": "2026-11-10T11:56:23+07:00",
-      "digestAt": "2026-11-10T11:56:23+07:00",
-      "status": "sent"
-    },
-    "rss:martin-fowler:a761b2d6d6a1206f": {
-      "url": "https://martinfowler.com/articles/never-send-slides/need-presentation.html",
-      "title": "Do you even need a presentation?",
-      "source": "rss:martin-fowler",
-      "seenAt": "2026-11-10T11:56:23+07:00",
-      "digestAt": "2026-11-10T11:56:23+07:00",
-      "status": "sent"
-    },
-    "rss:simonwillison:f932ce86887297f1": {
-      "url": "https://simonwillison.net/2026/Nov/10/prompting-claude-fable-52/",
-      "title": "Quoting Prompting Claude Fable 5.2",
-      "source": "rss:simonwillison",
-      "seenAt": "2026-11-10T20:14:05+07:00",
-      "status": "skipped"
-    },
-    "rss:simonwillison:c80838f46e535c12": {
-      "url": "https://simonwillison.net/2026/Nov/10/muse-ember/",
-      "title": "Introducing Our Smallest, Most Efficient Model: Muse Ember",
-      "source": "rss:simonwillison",
-      "seenAt": "2026-11-10T20:14:12+07:00",
-      "digestAt": "2026-11-10T20:14:12+07:00",
-      "status": "sent"
-    },
-    "rss:simonwillison:c4312adb767125dc": {
-      "url": "https://simonwillison.net/2026/Nov/10/yonkers-rises/",
-      "title": "Yonkers Rises",
-      "source": "rss:simonwillison",
-      "seenAt": "2026-11-10T20:14:12+07:00",
-      "digestAt": "2026-11-10T20:14:12+07:00",
-      "status": "sent"
-    },
-    "rss:martin-fowler:e05115fe9bc7cc15": {
-      "url": "https://martinfowler.com/fragments/2026-11-10.html",
-      "title": "Fragments: November 10",
-      "source": "rss:martin-fowler",
-      "seenAt": "2026-11-11T02:04:18+07:00",
-      "digestAt": "2026-11-11T02:04:18+07:00",
-      "status": "sent"
-    },
-    "rss:martin-fowler:409e41c640fc45ee": {
-      "url": "https://martinfowler.com/articles/durable-execution-agents.html",
-      "title": "Long-horizon agents and durable execution",
-      "source": "rss:martin-fowler",
-      "seenAt": "2026-11-11T02:04:18+07:00",
-      "digestAt": "2026-11-11T02:04:18+07:00",
-      "status": "sent"
-    },
-    "rss:simonwillison:e5607ea9b3456678": {
-      "url": "https://simonwillison.net/2026/Nov/10/llm-gemini/",
-      "title": "llm-gemini 0.36",
-      "source": "rss:simonwillison",
-      "seenAt": "2026-11-11T10:26:22+07:00",
-      "digestAt": "2026-11-11T10:26:22+07:00",
-      "status": "sent"
-    },
-    "rss:martin-fowler:e9af4baca2be2021": {
-      "url": "https://martinfowler.com/fragments/2026-09-29.html",
-      "title": "Fragments: September 29",
-      "source": "rss:martin-fowler",
-      "seenAt": "2026-11-11T10:26:22+07:00",
-      "digestAt": "2026-11-11T10:26:22+07:00",
-      "status": "sent"
-    },
-    "rss:martin-fowler:ff2c498d2462499c": {
-      "url": "https://martinfowler.com/articles/2026-social-traffic.html",
-      "title": "Social Media Engagement: summer 2026",
-      "source": "rss:martin-fowler",
-      "seenAt": "2026-11-11T10:26:22+07:00",
-      "digestAt": "2026-11-11T10:26:22+07:00",
-      "status": "sent"
-    },
-    "rss:martin-fowler:231ac6df8b60f0a8": {
-      "url": "https://martinfowler.com/articles/never-send-slides/slide-principles.html",
-      "title": "Principles for effective slides",
-      "source": "rss:martin-fowler",
-      "seenAt": "2026-11-11T19:25:20+07:00",
-      "digestAt": "2026-11-11T19:25:20+07:00",
-      "status": "sent"
-    },
-    "rss:simonwillison:460872e68e9eeabb": {
-      "url": "https://simonwillison.net/2026/Nov/11/llm/",
-      "title": "llm 0.37.2",
-      "source": "rss:simonwillison",
-      "seenAt": "2026-11-12T02:01:38+07:00",
-      "digestAt": "2026-11-12T02:01:38+07:00",
-      "status": "sent"
-    },
-    "rss:cloudflare:01M742VWRK37TPYYPMXERSCWKN": {
-      "url": "https://blog.cloudflare.com/choosing-quepaxa/",
-      "title": "Choosing QuePaxa, an unusual consensus algorithm",
-      "source": "rss:cloudflare",
-      "seenAt": "2026-11-12T02:01:38+07:00",
-      "digestAt": "2026-11-12T02:01:38+07:00",
-      "status": "sent"
-    },
-    "rss:simonwillison:967141e571a3a88a": {
-      "url": "https://simonwillison.net/2026/Nov/11/aws-emulator/",
-      "title": "aws-emulator",
-      "source": "rss:simonwillison",
-      "seenAt": "2026-11-12T11:35:50+07:00",
-      "digestAt": "2026-11-12T11:35:50+07:00",
-      "status": "sent"
-    },
-    "rss:simonwillison:6e96a802abbc1d38": {
-      "url": "https://simonwillison.net/2026/Nov/11/anthropic-ipo-roadshow/",
-      "title": "Anthropic's IPO roadshow video",
-      "source": "rss:simonwillison",
-      "seenAt": "2026-11-12T11:35:50+07:00",
-      "digestAt": "2026-11-12T11:35:50+07:00",
-      "status": "sent"
-    },
-    "rss:martin-fowler:c84536febb2f56f5": {
-      "url": "https://martinfowler.com/articles/tests-as-data.html",
-      "title": "Tests as data: ensuring AI-generated code does what we want",
-      "source": "rss:martin-fowler",
-      "seenAt": "2026-11-12T11:35:50+07:00",
-      "digestAt": "2026-11-12T11:35:50+07:00",
-      "status": "sent"
-    },
-    "rss:simonwillison:8ba32157965a133a": {
-      "url": "https://simonwillison.net/2026/Nov/11/tools-tags/",
-      "title": "Browse tools.simonwillison.net by tag",
-      "source": "rss:simonwillison",
-      "seenAt": "2026-11-12T11:35:50+07:00",
-      "digestAt": "2026-11-12T11:35:50+07:00",
       "status": "sent"
     },
     "rss:simonwillison:485ec329c8b74027": {
@@ -1370,6 +890,52 @@
       "source": "rss:cloudflare",
       "seenAt": "2026-12-01T19:36:53+07:00",
       "digestAt": "2026-12-01T19:36:53+07:00",
+      "status": "sent"
+    },
+    "rss:simonwillison:921bd3f501f17f11": {
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "source": "rss:simonwillison",
+      "seenAt": "2026-12-12T11:49:09+07:00",
+      "status": "skipped"
+    },
+    "rss:simonwillison:28dabc43588392fb": {
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "title": "datasette-llm 0.2a0",
+      "source": "rss:simonwillison",
+      "seenAt": "2026-12-12T11:49:11+07:00",
+      "status": "skipped"
+    },
+    "rss:simonwillison:ba4a52074ba01104": {
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "title": "GPT-6.3 Astra",
+      "source": "rss:simonwillison",
+      "seenAt": "2026-12-12T11:49:17+07:00",
+      "digestAt": "2026-12-12T11:49:17+07:00",
+      "status": "sent"
+    },
+    "rss:simonwillison:fb3cbca66bd377f5": {
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "source": "rss:simonwillison",
+      "seenAt": "2026-12-12T11:49:17+07:00",
+      "digestAt": "2026-12-12T11:49:17+07:00",
+      "status": "sent"
+    },
+    "rss:cloudflare:01M9GSE1413AYYV812NYZTW6EC": {
+      "url": "https://blog.cloudflare.com/pq-your-domain/",
+      "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+      "source": "rss:cloudflare",
+      "seenAt": "2026-12-12T11:49:17+07:00",
+      "digestAt": "2026-12-12T11:49:17+07:00",
+      "status": "sent"
+    },
+    "rss:github-engineering:https://github.blog/github-availability-report-november-2026": {
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+      "title": "GitHub availability report: November 2026",
+      "source": "rss:github-engineering",
+      "seenAt": "2026-12-12T11:49:17+07:00",
+      "digestAt": "2026-12-12T11:49:17+07:00",
       "status": "sent"
     }
   }
