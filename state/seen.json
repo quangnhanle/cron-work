@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T18:55:54+07:00",
+  "updatedAt": "2026-12-14T19:44:06+07:00",
   "items": {
     "rss:npj-quantum-information:337d6d4fa384dadd": {
       "url": "https://www.nature.com/articles/s41534-026-01401-0",
@@ -710,6 +710,38 @@
       "source": "rss:prx-quantum",
       "seenAt": "2026-12-13T18:55:54+07:00",
       "digestAt": "2026-12-13T18:55:54+07:00",
+      "status": "sent"
+    },
+    "rss:arxiv-quant-ph:oai:arXiv.org:2610.03528v2": {
+      "url": "https://arxiv.org/abs/2610.03528",
+      "title": "Breaking the chain: geometry-native state preparation with ASPIRE",
+      "source": "rss:arxiv-quant-ph",
+      "seenAt": "2026-12-14T19:44:06+07:00",
+      "digestAt": "2026-12-14T19:44:06+07:00",
+      "status": "sent"
+    },
+    "rss:arxiv-quant-ph:oai:arXiv.org:2612.17631v1": {
+      "url": "https://arxiv.org/abs/2612.17631",
+      "title": "Hardware-Efficient Recurrent Neural Decoders for Surface Codes: Toward Real-Time FPGA Deployment",
+      "source": "rss:arxiv-quant-ph",
+      "seenAt": "2026-12-14T19:44:06+07:00",
+      "digestAt": "2026-12-14T19:44:06+07:00",
+      "status": "sent"
+    },
+    "rss:quantum-computing-report:https://quantumcomputingreport.com/?p=50157": {
+      "url": "https://quantumcomputingreport.com/qblox-reports-6-1-microsecond-gpu-round-trip-latency-with-nvidia-nvqlink-and-dgx-spark/",
+      "title": "Qblox Reports 6.1 Microsecond GPU Round-Trip Latency With NVIDIA NVQLink and DGX Spark",
+      "source": "rss:quantum-computing-report",
+      "seenAt": "2026-12-14T19:44:06+07:00",
+      "digestAt": "2026-12-14T19:44:06+07:00",
+      "status": "sent"
+    },
+    "rss:quantum-computing-report:https://quantumcomputingreport.com/?p=50189": {
+      "url": "https://quantumcomputingreport.com/researchers-reproduce-googles-65-qubit-quantum-echoes-benchmark-on-a-standard-cpu-using-coherent-core-simulation/",
+      "title": "Researchers Reproduce Google’s 65-Qubit Quantum Echoes Benchmark on a Standard CPU Using Coherent-Core Simulation",
+      "source": "rss:quantum-computing-report",
+      "seenAt": "2026-12-14T19:44:06+07:00",
+      "digestAt": "2026-12-14T19:44:06+07:00",
       "status": "sent"
     }
   }
