@@ -1,46 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T19:44:06+07:00",
+  "updatedAt": "2026-12-16T01:35:23+07:00",
   "items": {
-    "rss:npj-quantum-information:337d6d4fa384dadd": {
-      "url": "https://www.nature.com/articles/s41534-026-01401-0",
-      "title": "Fault-tolerant quantum error correction for constant-excitation stabilizer codes under coherent noise",
-      "source": "rss:npj-quantum-information",
-      "seenAt": "2026-11-15T12:04:13+07:00",
-      "status": "skipped"
-    },
-    "rss:quantum-journal:https://quantum-journal.org/?post_type=paper&p=19184": {
-      "url": "https://quantum-journal.org/papers/q-2026-11-10-2265/",
-      "title": "Fast simulations of X-ray absorption spectroscopy for battery materials on a quantum computer",
-      "source": "rss:quantum-journal",
-      "seenAt": "2026-11-15T12:04:21+07:00",
-      "digestAt": "2026-11-15T12:04:21+07:00",
-      "status": "sent"
-    },
-    "rss:prx-quantum:cc83e7c4613270b8": {
-      "url": "http://link.aps.org/doi/10.1103/d6qf-5chk",
-      "title": "Information-Theoretic Principle of Emergent 1-Form Symmetries",
-      "source": "rss:prx-quantum",
-      "seenAt": "2026-11-15T12:04:21+07:00",
-      "digestAt": "2026-11-15T12:04:21+07:00",
-      "status": "sent"
-    },
-    "rss:prx-quantum:932010684f62af6c": {
-      "url": "http://link.aps.org/doi/10.1103/kfxl-rv7c",
-      "title": "Constant-Depth Clifford-Hierarchy Gates via Non-Abelian Surface Codes",
-      "source": "rss:prx-quantum",
-      "seenAt": "2026-11-15T12:04:21+07:00",
-      "digestAt": "2026-11-15T12:04:21+07:00",
-      "status": "sent"
-    },
-    "rss:quantum-journal:https://quantum-journal.org/?post_type=paper&p=19192": {
-      "url": "https://quantum-journal.org/papers/q-2026-11-10-2267/",
-      "title": "Lower-depth local encoding circuits for the surface code",
-      "source": "rss:quantum-journal",
-      "seenAt": "2026-11-15T12:04:21+07:00",
-      "digestAt": "2026-11-15T12:04:21+07:00",
-      "status": "sent"
-    },
     "rss:arxiv-quant-ph:oai:arXiv.org:2611.12985v2": {
       "url": "https://arxiv.org/abs/2611.12985",
       "title": "Parametric Proof-Carrying Compilation for Quantum Error-Correction",
@@ -742,6 +703,54 @@
       "source": "rss:quantum-computing-report",
       "seenAt": "2026-12-14T19:44:06+07:00",
       "digestAt": "2026-12-14T19:44:06+07:00",
+      "status": "sent"
+    },
+    "rss:arxiv-quant-ph:oai:arXiv.org:2612.22323v1": {
+      "url": "https://arxiv.org/abs/2612.22323",
+      "title": "Fault-tolerant single-shot quantum error correction under general local circuit noise",
+      "source": "rss:arxiv-quant-ph",
+      "seenAt": "2026-12-16T01:35:23+07:00",
+      "digestAt": "2026-12-16T01:35:23+07:00",
+      "status": "sent"
+    },
+    "rss:arxiv-quant-ph:oai:arXiv.org:2612.22642v1": {
+      "url": "https://arxiv.org/abs/2612.22642",
+      "title": "From Optical Noise to Fault-Tolerant Logical Gates in Photonic Quantum Computing",
+      "source": "rss:arxiv-quant-ph",
+      "seenAt": "2026-12-16T01:35:23+07:00",
+      "digestAt": "2026-12-16T01:35:23+07:00",
+      "status": "sent"
+    },
+    "rss:arxiv-quant-ph:oai:arXiv.org:2506.09527v3": {
+      "url": "https://arxiv.org/abs/2506.09527",
+      "title": "Out of Tune: Demystifying Noise-Effects on Quantum Fourier Models",
+      "source": "rss:arxiv-quant-ph",
+      "seenAt": "2026-12-16T01:35:23+07:00",
+      "digestAt": "2026-12-16T01:35:23+07:00",
+      "status": "sent"
+    },
+    "rss:quantum-computing-report:https://quantumcomputingreport.com/?p=50244": {
+      "url": "https://quantumcomputingreport.com/quantum-art-unveils-clifford-compiler-compressing-arbitrary-operations-to-four-or-fewer-multiqubit-gates/",
+      "title": "Quantum Art Unveils Clifford Compiler Compressing Arbitrary Operations to Four or Fewer Multiqubit Gates",
+      "source": "rss:quantum-computing-report",
+      "seenAt": "2026-12-16T01:35:23+07:00",
+      "digestAt": "2026-12-16T01:35:23+07:00",
+      "status": "sent"
+    },
+    "rss:quantum-computing-report:https://quantumcomputingreport.com/?p=50209": {
+      "url": "https://quantumcomputingreport.com/microsoft-selected-as-quantum-software-provider-for-new-mexico-logical-qubit-initiative/",
+      "title": "Microsoft Selected as Quantum Software Provider for New Mexico Logical Qubit Initiative",
+      "source": "rss:quantum-computing-report",
+      "seenAt": "2026-12-16T01:35:23+07:00",
+      "digestAt": "2026-12-16T01:35:23+07:00",
+      "status": "sent"
+    },
+    "rss:quantum-computing-report:https://quantumcomputingreport.com/?p=50199": {
+      "url": "https://quantumcomputingreport.com/podcast-with-callum-stewart-principal-at-bullhound-capital/",
+      "title": "Podcast with Callum Stewart, Principal at Bullhound Capital",
+      "source": "rss:quantum-computing-report",
+      "seenAt": "2026-12-16T01:35:23+07:00",
+      "digestAt": "2026-12-16T01:35:23+07:00",
       "status": "sent"
     }
   }
