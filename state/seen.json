@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T18:10:03+07:00",
+  "updatedAt": "2026-12-17T11:51:01+07:00",
   "items": {
     "rss:arxiv-quant-ph:oai:arXiv.org:2611.23165v1": {
       "url": "https://arxiv.org/abs/2611.23165",
@@ -703,6 +703,30 @@
       "source": "rss:arxiv-quant-ph",
       "seenAt": "2026-12-16T18:10:03+07:00",
       "digestAt": "2026-12-16T18:10:03+07:00",
+      "status": "sent"
+    },
+    "rss:arxiv-quant-ph:oai:arXiv.org:2502.11239v3": {
+      "url": "https://arxiv.org/abs/2502.11239",
+      "title": "Towards identifying possible fault-tolerant advantage of quantum linear system algorithms in terms of space, time and energy",
+      "source": "rss:arxiv-quant-ph",
+      "seenAt": "2026-12-17T11:51:01+07:00",
+      "digestAt": "2026-12-17T11:51:01+07:00",
+      "status": "sent"
+    },
+    "rss:arxiv-quant-ph:oai:arXiv.org:2612.24567v1": {
+      "url": "https://arxiv.org/abs/2612.24567",
+      "title": "Near-term quantum computing using photons: boson sampling and emerging paradigms",
+      "source": "rss:arxiv-quant-ph",
+      "seenAt": "2026-12-17T11:51:01+07:00",
+      "digestAt": "2026-12-17T11:51:01+07:00",
+      "status": "sent"
+    },
+    "rss:arxiv-quant-ph:oai:arXiv.org:2612.24008v1": {
+      "url": "https://arxiv.org/abs/2612.24008",
+      "title": "A Hybrid QAOA-Rodeo Algorithm Framework for Solving Combinatorial Optimization Problems",
+      "source": "rss:arxiv-quant-ph",
+      "seenAt": "2026-12-17T11:51:01+07:00",
+      "digestAt": "2026-12-17T11:51:01+07:00",
       "status": "sent"
     }
   }
