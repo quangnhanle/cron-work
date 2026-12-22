@@ -1,23 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T11:15:03+07:00",
+  "updatedAt": "2026-12-22T12:44:23+07:00",
   "items": {
-    "rss:quantum-journal:https://quantum-journal.org/?post_type=paper&p=19275": {
-      "url": "https://quantum-journal.org/papers/q-2026-11-19-2278/",
-      "title": "Improved parameter initialization for the (local) unitary cluster Jastrow ansatz",
-      "source": "rss:quantum-journal",
-      "seenAt": "2026-11-22T12:25:01+07:00",
-      "digestAt": "2026-11-22T12:25:01+07:00",
-      "status": "sent"
-    },
-    "rss:prx-quantum:396473786c5dae9c": {
-      "url": "http://link.aps.org/doi/10.1103/3fj5-gn1h",
-      "title": "Accelerating Fault-Tolerant Quantum Computation with Good Quantum Low-Density Parity-Check Codes",
-      "source": "rss:prx-quantum",
-      "seenAt": "2026-11-22T12:25:01+07:00",
-      "digestAt": "2026-11-22T12:25:01+07:00",
-      "status": "sent"
-    },
     "rss:arxiv-quant-ph:oai:arXiv.org:2504.11670v3": {
       "url": "https://arxiv.org/abs/2504.11670",
       "title": "Adaptive Entanglement Distillation",
