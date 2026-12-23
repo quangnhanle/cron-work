@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T12:44:23+07:00",
+  "updatedAt": "2026-12-23T11:58:00+07:00",
   "items": {
     "rss:arxiv-quant-ph:oai:arXiv.org:2504.11670v3": {
       "url": "https://arxiv.org/abs/2504.11670",
@@ -647,6 +647,30 @@
       "source": "rss:quantum-computing-report",
       "seenAt": "2026-12-21T11:15:03+07:00",
       "digestAt": "2026-12-21T11:15:03+07:00",
+      "status": "sent"
+    },
+    "rss:arxiv-quant-ph:oai:arXiv.org:2412.15317v3": {
+      "url": "https://arxiv.org/abs/2412.15317",
+      "title": "A correspondence between quantum error correcting codes and quantum reference frames",
+      "source": "rss:arxiv-quant-ph",
+      "seenAt": "2026-12-23T11:58:00+07:00",
+      "digestAt": "2026-12-23T11:58:00+07:00",
+      "status": "sent"
+    },
+    "rss:arxiv-quant-ph:oai:arXiv.org:2612.35351v1": {
+      "url": "https://arxiv.org/abs/2612.35351",
+      "title": "Fault-Tolerant Quantum Chemistry in Contextual Subspaces",
+      "source": "rss:arxiv-quant-ph",
+      "seenAt": "2026-12-23T11:58:00+07:00",
+      "digestAt": "2026-12-23T11:58:00+07:00",
+      "status": "sent"
+    },
+    "rss:quantum-computing-report:https://quantumcomputingreport.com/?p=50550": {
+      "url": "https://quantumcomputingreport.com/zurich-instruments-to-supply-zqcs-control-system-with-real-time-branching-for-150-qubit-uk-proqure-testbed/",
+      "title": "Zurich Instruments to Supply ZQCS Control System with Real-Time Branching for 150-Qubit UK ProQure Testbed",
+      "source": "rss:quantum-computing-report",
+      "seenAt": "2026-12-23T11:58:00+07:00",
+      "digestAt": "2026-12-23T11:58:00+07:00",
       "status": "sent"
     }
   }
