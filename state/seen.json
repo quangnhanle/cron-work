@@ -1,39 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T12:03:37+07:00",
+  "updatedAt": "2026-12-25T11:51:43+07:00",
   "items": {
-    "rss:arxiv-quant-ph:oai:arXiv.org:2511.06124v2": {
-      "url": "https://arxiv.org/abs/2511.06124",
-      "title": "Addressable gate-based logical computation with quantum LDPC codes",
-      "source": "rss:arxiv-quant-ph",
-      "seenAt": "2026-11-24T15:40:51+07:00",
-      "digestAt": "2026-11-24T15:40:51+07:00",
-      "status": "sent"
-    },
-    "rss:arxiv-quant-ph:oai:arXiv.org:2605.14042v3": {
-      "url": "https://arxiv.org/abs/2605.14042",
-      "title": "C-Phase-Aware Compilation for Efficient Fault-Tolerant Quantum Execution",
-      "source": "rss:arxiv-quant-ph",
-      "seenAt": "2026-11-24T15:40:51+07:00",
-      "digestAt": "2026-11-24T15:40:51+07:00",
-      "status": "sent"
-    },
-    "rss:arxiv-quant-ph:oai:arXiv.org:2611.30676v1": {
-      "url": "https://arxiv.org/abs/2611.30676",
-      "title": "THeatA: Transport- and Heating-aware QEC simulation with Cooling Strategies for QCCD Trapped-Ion Systems",
-      "source": "rss:arxiv-quant-ph",
-      "seenAt": "2026-11-24T15:40:51+07:00",
-      "digestAt": "2026-11-24T15:40:51+07:00",
-      "status": "sent"
-    },
-    "rss:arxiv-quant-ph:oai:arXiv.org:2605.21746v2": {
-      "url": "https://arxiv.org/abs/2605.21746",
-      "title": "GeneCS: Synthesizing Resource-Efficient Code Surgery for Arbitrary Quantum Stabilizer Codes",
-      "source": "rss:arxiv-quant-ph",
-      "seenAt": "2026-11-24T15:40:51+07:00",
-      "digestAt": "2026-11-24T15:40:51+07:00",
-      "status": "sent"
-    },
     "rss:arxiv-quant-ph:oai:arXiv.org:2510.12677v3": {
       "url": "https://arxiv.org/abs/2510.12677",
       "title": "Decoding Multimode Gottesman-Kitaev-Preskill Codes with Noisy Auxiliary States",
@@ -607,6 +575,38 @@
       "source": "rss:quantum-computing-report",
       "seenAt": "2026-12-23T11:58:00+07:00",
       "digestAt": "2026-12-23T11:58:00+07:00",
+      "status": "sent"
+    },
+    "rss:arxiv-quant-ph:oai:arXiv.org:2612.11867v2": {
+      "url": "https://arxiv.org/abs/2612.11867",
+      "title": "Benchmarking Quantum Models for Climate Modeling and Earth Observation: Capacity, Generalization, and Potential Quantum Advantage",
+      "source": "rss:arxiv-quant-ph",
+      "seenAt": "2026-12-25T11:51:43+07:00",
+      "digestAt": "2026-12-25T11:51:43+07:00",
+      "status": "sent"
+    },
+    "rss:arxiv-quant-ph:oai:arXiv.org:2612.38802v1": {
+      "url": "https://arxiv.org/abs/2612.38802",
+      "title": "Digital Adiabatic Doping of the Fermi-Hubbard Model",
+      "source": "rss:arxiv-quant-ph",
+      "seenAt": "2026-12-25T11:51:43+07:00",
+      "digestAt": "2026-12-25T11:51:43+07:00",
+      "status": "sent"
+    },
+    "rss:arxiv-quant-ph:oai:arXiv.org:2508.08852v2": {
+      "url": "https://arxiv.org/abs/2508.08852",
+      "title": "A Brief Introduction to Quantum Query Complexity",
+      "source": "rss:arxiv-quant-ph",
+      "seenAt": "2026-12-25T11:51:43+07:00",
+      "digestAt": "2026-12-25T11:51:43+07:00",
+      "status": "sent"
+    },
+    "rss:arxiv-quant-ph:oai:arXiv.org:2609.19090v2": {
+      "url": "https://arxiv.org/abs/2609.19090",
+      "title": "Arithmetic tensor geometry and the price of AI advice in quantum error correction",
+      "source": "rss:arxiv-quant-ph",
+      "seenAt": "2026-12-25T11:51:43+07:00",
+      "digestAt": "2026-12-25T11:51:43+07:00",
       "status": "sent"
     }
   }
