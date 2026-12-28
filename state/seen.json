@@ -1,31 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T11:48:51+07:00",
+  "updatedAt": "2026-12-28T11:58:50+07:00",
   "items": {
-    "rss:arxiv-quant-ph:oai:arXiv.org:2611.34266v1": {
-      "url": "https://arxiv.org/abs/2611.34266",
-      "title": "Quantum Algorithm for Direct Estimation of Energy-Level Differences via Quantum Dynamics Simulation",
-      "source": "rss:arxiv-quant-ph",
-      "seenAt": "2026-11-26T14:04:07+07:00",
-      "digestAt": "2026-11-26T14:04:07+07:00",
-      "status": "sent"
-    },
-    "rss:arxiv-quant-ph:oai:arXiv.org:2611.33389v1": {
-      "url": "https://arxiv.org/abs/2611.33389",
-      "title": "Constructively Embedding Quantum Error-Correcting Codes",
-      "source": "rss:arxiv-quant-ph",
-      "seenAt": "2026-11-26T14:04:07+07:00",
-      "digestAt": "2026-11-26T14:04:07+07:00",
-      "status": "sent"
-    },
-    "rss:arxiv-quant-ph:oai:arXiv.org:2611.33337v1": {
-      "url": "https://arxiv.org/abs/2611.33337",
-      "title": "Using a static spacetime subsystem code to calculate Floquet code distance",
-      "source": "rss:arxiv-quant-ph",
-      "seenAt": "2026-11-26T14:04:07+07:00",
-      "digestAt": "2026-11-26T14:04:07+07:00",
-      "status": "sent"
-    },
     "rss:quantum-journal:https://quantum-journal.org/?post_type=paper&p=19325": {
       "url": "https://quantum-journal.org/papers/q-2026-11-27-2286/",
       "title": "Decoding Multimode Gottesman-Kitaev-Preskill Codes with Noisy Auxiliary States",
