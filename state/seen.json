@@ -1,39 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T11:58:50+07:00",
+  "updatedAt": "2026-12-29T13:05:50+07:00",
   "items": {
-    "rss:quantum-journal:https://quantum-journal.org/?post_type=paper&p=19325": {
-      "url": "https://quantum-journal.org/papers/q-2026-11-27-2286/",
-      "title": "Decoding Multimode Gottesman-Kitaev-Preskill Codes with Noisy Auxiliary States",
-      "source": "rss:quantum-journal",
-      "seenAt": "2026-11-29T12:54:04+07:00",
-      "digestAt": "2026-11-29T12:54:04+07:00",
-      "status": "sent"
-    },
-    "rss:prx-quantum:a37df55a54de5274": {
-      "url": "http://link.aps.org/doi/10.1103/ghn4-8y96",
-      "title": "<i>In Situ</i> Benchmarking of Fault-Tolerant Quantum Circuits: Clifford Circuits",
-      "source": "rss:prx-quantum",
-      "seenAt": "2026-11-29T12:54:04+07:00",
-      "digestAt": "2026-11-29T12:54:04+07:00",
-      "status": "sent"
-    },
-    "rss:prx-quantum:8b32319be91b0ae5": {
-      "url": "http://link.aps.org/doi/10.1103/z1hc-nqw5",
-      "title": "Adaptive Estimation of Drifting Noise in Quantum Error Correction",
-      "source": "rss:prx-quantum",
-      "seenAt": "2026-11-29T12:54:04+07:00",
-      "digestAt": "2026-11-29T12:54:04+07:00",
-      "status": "sent"
-    },
-    "rss:quantum-journal:https://quantum-journal.org/?post_type=paper&p=19297": {
-      "url": "https://quantum-journal.org/papers/q-2026-11-25-2282/",
-      "title": "Climbing the Clifford Hierarchy",
-      "source": "rss:quantum-journal",
-      "seenAt": "2026-11-29T12:54:04+07:00",
-      "digestAt": "2026-11-29T12:54:04+07:00",
-      "status": "sent"
-    },
     "rss:quantum-computing-report:https://quantumcomputingreport.com/?p=49328": {
       "url": "https://quantumcomputingreport.com/bluequbit-selects-eight-research-teams-for-150000-quantum-flywheel-grant-program/",
       "title": "BlueQubit Selects Eight Research Teams for $150,000 Quantum Flywheel Grant Program",
