@@ -1,15 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T12:10:58+07:00",
+  "updatedAt": "2026-12-31T12:14:19+07:00",
   "items": {
-    "rss:quantum-computing-report:https://quantumcomputingreport.com/?p=49328": {
-      "url": "https://quantumcomputingreport.com/bluequbit-selects-eight-research-teams-for-150000-quantum-flywheel-grant-program/",
-      "title": "BlueQubit Selects Eight Research Teams for $150,000 Quantum Flywheel Grant Program",
-      "source": "rss:quantum-computing-report",
-      "seenAt": "2026-11-30T13:32:17+07:00",
-      "digestAt": "2026-11-30T13:32:17+07:00",
-      "status": "sent"
-    },
     "rss:arxiv-quant-ph:oai:arXiv.org:2611.18504v2": {
       "url": "https://arxiv.org/abs/2611.18504",
       "title": "Agentic AI for Discovering Fault-Tolerant Quantum Circuits",
