@@ -1,31 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T12:38:30+07:00",
+  "updatedAt": "2027-01-02T12:01:25+07:00",
   "items": {
-    "rss:arxiv-quant-ph:oai:arXiv.org:2612.00460v1": {
-      "url": "https://arxiv.org/abs/2612.00460",
-      "title": "Benchmarking sample-based Krylov quantum diagonalization for Hubbard models on near-term superconducting quantum computers",
-      "source": "rss:arxiv-quant-ph",
-      "seenAt": "2026-12-03T03:22:02+07:00",
-      "digestAt": "2026-12-03T03:22:02+07:00",
-      "status": "sent"
-    },
-    "rss:arxiv-quant-ph:oai:arXiv.org:2612.00193v1": {
-      "url": "https://arxiv.org/abs/2612.00193",
-      "title": "CXL Is All You Need for Real-Time Quantum Error Correction",
-      "source": "rss:arxiv-quant-ph",
-      "seenAt": "2026-12-03T03:22:02+07:00",
-      "digestAt": "2026-12-03T03:22:02+07:00",
-      "status": "sent"
-    },
-    "rss:arxiv-quant-ph:oai:arXiv.org:2402.16603v4": {
-      "url": "https://arxiv.org/abs/2402.16603",
-      "title": "Estimating the electrical energy cost of performing arbitrary state preparation using qubits and qudits in integrated photonic circuits",
-      "source": "rss:arxiv-quant-ph",
-      "seenAt": "2026-12-03T03:22:02+07:00",
-      "digestAt": "2026-12-03T03:22:02+07:00",
-      "status": "sent"
-    },
     "rss:arxiv-quant-ph:oai:arXiv.org:2603.09901v3": {
       "url": "https://arxiv.org/abs/2603.09901",
       "title": "Has quantum advantage been achieved?",
